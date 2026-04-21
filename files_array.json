@@ -1,0 +1,22 @@
+{
+  "files": [
+    {
+      "name": "users"
+    },
+    {
+      "name": "accounts"
+    },
+    {
+      "name": "merchants"
+    },
+    {
+      "name": "devices"
+    },
+    {
+      "name": "location"
+    },
+    {
+      "name": "payment"
+    }
+  ]
+}
