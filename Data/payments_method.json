@@ -1,0 +1,7 @@
+[
+  { "payment_method": "UPI", "risk_level": "medium" },
+  { "payment_method": "card", "risk_level": "high" },
+  { "payment_method": "wallet", "risk_level": "low" },
+  { "payment_method": "netbanking", "risk_level": "medium" },
+  { "payment_method": "crypto", "risk_level": "high" }
+]

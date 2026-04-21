@@ -1,0 +1,12 @@
+[
+  { "location": "Delhi", "risk_score": 0.8 },
+  { "location": "Mumbai", "risk_score": 0.5 },
+  { "location": "Hyderabad", "risk_score": 0.3 },
+  { "location": "Chennai", "risk_score": 0.4 },
+  { "location": "Bangalore", "risk_score": 0.6 },
+  { "location": "Pune", "risk_score": 0.45 },
+  { "location": "Kolkata", "risk_score": 0.55 },
+  { "location": "Ahmedabad", "risk_score": 0.5 },
+  { "location": "Jaipur", "risk_score": 0.48 },
+  { "location": "Lucknow", "risk_score": 0.52 }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "user_id": "u101",
+    "name": "Ravi Kumar",
+    "age": 32,
+    "city": "Hyderabad",
+    "kyc_status": "verified",
+    "risk_profile": "low"
+  },
+  {
+    "user_id": "u102",
+    "name": "Anita Sharma",
+    "age": 28,
+    "city": "Delhi",
+    "kyc_status": "verified",
+    "risk_profile": "medium"
+  },
+  {
+    "user_id": "u103",
+    "name": "Rahul Verma",
+    "age": 35,
+    "city": "Mumbai",
+    "kyc_status": "verified",
+    "risk_profile": "low"
+  },
+  {
+    "user_id": "u104",
+    "name": "Sneha Reddy",
+    "age": 30,
+    "city": "Chennai",
+    "kyc_status": "verified",
+    "risk_profile": "low"
+  },
+  {
+    "user_id": "u105",
+    "name": "Amit Singh",
+    "age": 40,
+    "city": "Bangalore",
+    "kyc_status": "verified",
+    "risk_profile": "medium"
+  },
+  {
+    "user_id": "u106",
+    "name": "Priya Nair",
+    "age": 27,
+    "city": "Mumbai",
+    "kyc_status": "verified",
+    "risk_profile": "low"
+  },
+  {
+    "user_id": "u107",
+    "name": "Kiran Rao",
+    "age": 31,
+    "city": "Chennai",
+    "kyc_status": "verified",
+    "risk_profile": "low"
+  },
+  {
+    "user_id": "u108",
+    "name": "Arjun Mehta",
+    "age": 29,
+    "city": "Bangalore",
+    "kyc_status": "verified",
+    "risk_profile": "medium"
+  },
+  {
+    "user_id": "u109",
+    "name": "Neha Joshi",
+    "age": 33,
+    "city": "Delhi",
+    "kyc_status": "verified",
+    "risk_profile": "low"
+  },
+  {
+    "user_id": "u110",
+    "name": "Vikram Patel",
+    "age": 38,
+    "city": "Hyderabad",
+    "kyc_status": "verified",
+    "risk_profile": "low"
+  }
+]

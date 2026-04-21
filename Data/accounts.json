@@ -1,0 +1,62 @@
+[
+  {
+    "account_id": "a501",
+    "user_id": "u101",
+    "balance": 150000,
+    "status": "active"
+  },
+  {
+    "account_id": "a502",
+    "user_id": "u102",
+    "balance": 80000,
+    "status": "active"
+  },
+  {
+    "account_id": "a503",
+    "user_id": "u103",
+    "balance": 120000,
+    "status": "active"
+  },
+  {
+    "account_id": "a504",
+    "user_id": "u104",
+    "balance": 60000,
+    "status": "active"
+  },
+  {
+    "account_id": "a505",
+    "user_id": "u105",
+    "balance": 200000,
+    "status": "active"
+  },
+  {
+    "account_id": "a506",
+    "user_id": "u106",
+    "balance": 90000,
+    "status": "active"
+  },
+  {
+    "account_id": "a507",
+    "user_id": "u107",
+    "balance": 70000,
+    "status": "active"
+  },
+  {
+    "account_id": "a508",
+    "user_id": "u108",
+    "balance": 110000,
+    "status": "active"
+  },
+  {
+    "account_id": "a509",
+    "user_id": "u109",
+    "balance": 50000,
+    "status": "active"
+  },
+  {
+    "account_id": "a510",
+    "user_id": "u110",
+    "balance": 175000,
+    "status": "active"
+  }
+]

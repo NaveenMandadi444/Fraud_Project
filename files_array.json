@@ -1,21 +1,20 @@
- [
-    {
-      "name": "users"
-    },
-    {
-      "name": "accounts"
-    },
-    {
-      "name": "merchants"
-    },
-    {
-      "name": "devices"
-    },
-    {
-      "name": "location"
-    },
-    {
-      "name": "payment"
-    }
-  ]
-
+[
+  {
+    "name": "users.json"
+  },
+  {
+    "name": "accounts.json"
+  },
+  {
+    "name": "merchants.json"
+  },
+  {
+    "name": "devices.json"
+  },
+  {
+    "name": "location.json"
+  },
+  {
+    "name": "payment"
+  }
+]

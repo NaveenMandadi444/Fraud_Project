@@ -1,0 +1,62 @@
+[
+  {
+    "merchant_id": "m301",
+    "merchant_name": "Amazon",
+    "category": "E-commerce",
+    "risk_level": "medium"
+  },
+  {
+    "merchant_id": "m302",
+    "merchant_name": "Flipkart",
+    "category": "E-commerce",
+    "risk_level": "medium"
+  },
+  {
+    "merchant_id": "m303",
+    "merchant_name": "Swiggy",
+    "category": "Food",
+    "risk_level": "low"
+  },
+  {
+    "merchant_id": "m304",
+    "merchant_name": "Zomato",
+    "category": "Food",
+    "risk_level": "low"
+  },
+  {
+    "merchant_id": "m305",
+    "merchant_name": "Reliance Store",
+    "category": "Retail",
+    "risk_level": "medium"
+  },
+  {
+    "merchant_id": "m306",
+    "merchant_name": "Unknown Store",
+    "category": "Retail",
+    "risk_level": "high"
+  },
+  {
+    "merchant_id": "m307",
+    "merchant_name": "MakeMyTrip",
+    "category": "Travel",
+    "risk_level": "low"
+  },
+  {
+    "merchant_id": "m308",
+    "merchant_name": "IRCTC",
+    "category": "Travel",
+    "risk_level": "medium"
+  },
+  {
+    "merchant_id": "m309",
+    "merchant_name": "Croma",
+    "category": "Electronics",
+    "risk_level": "medium"
+  },
+  {
+    "merchant_id": "m310",
+    "merchant_name": "Local Shop",
+    "category": "Retail",
+    "risk_level": "high"
+  }
+]

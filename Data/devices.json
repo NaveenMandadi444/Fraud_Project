@@ -1,0 +1,62 @@
+[
+  {
+    "device_id": "d201",
+    "user_id": "u101",
+    "device_type": "mobile",
+    "is_trusted": true
+  },
+  {
+    "device_id": "d202",
+    "user_id": "u102",
+    "device_type": "web",
+    "is_trusted": true
+  },
+  {
+    "device_id": "d203",
+    "user_id": "u103",
+    "device_type": "mobile",
+    "is_trusted": true
+  },
+  {
+    "device_id": "d204",
+    "user_id": "u104",
+    "device_type": "web",
+    "is_trusted": false
+  },
+  {
+    "device_id": "d205",
+    "user_id": "u105",
+    "device_type": "mobile",
+    "is_trusted": true
+  },
+  {
+    "device_id": "d206",
+    "user_id": "u106",
+    "device_type": "mobile",
+    "is_trusted": false
+  },
+  {
+    "device_id": "d207",
+    "user_id": "u107",
+    "device_type": "web",
+    "is_trusted": true
+  },
+  {
+    "device_id": "d208",
+    "user_id": "u108",
+    "device_type": "mobile",
+    "is_trusted": true
+  },
+  {
+    "device_id": "d209",
+    "user_id": "u109",
+    "device_type": "web",
+    "is_trusted": false
+  },
+  {
+    "device_id": "d210",
+    "user_id": "u110",
+    "device_type": "mobile",
+    "is_trusted": true
+  }
+]
